@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0A0A0A">
+<meta name="robots" content="noindex">
+<title>Thank You — Jason Howell</title>
+<style>
+@font-face{font-family:"Anton";src:url("assets/fonts/anton.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Archivo";src:url("assets/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62.5% 125%;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url("assets/fonts/sourceserif4-italic.woff2") format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+
+:root{
+  --black:#0A0A0A;
+  --white:#FFFFFF;
+  --white-70:rgba(255,255,255,.72);
+  --gold:#84704F;
+  --gold-bright:#A8946E;
+  --gold-line:rgba(132,112,79,.45);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%}
+
+body{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:
+    radial-gradient(circle at 50% 35%, rgba(132,112,79,.14), transparent 36%),
+    var(--black);
+  color:var(--white);
+  font-family:"Archivo","Helvetica Neue",Arial,sans-serif;
+  padding:2rem 1.5rem;
+  -webkit-font-smoothing:antialiased;
+}
+
+main{
+  width:min(720px,100%);
+  text-align:center;
+}
+
+.eyebrow{
+  font-size:.78rem;
+  font-weight:700;
+  letter-spacing:.32em;
+  text-transform:uppercase;
+  color:var(--gold-bright);
+  margin-bottom:1.25rem;
+}
+
+.thankyou-wrap{
+  display:flex;
+  justify-content:center;
+  margin-top:.3rem;
+}
+
+h1{
+  position:relative;
+  display:inline-block;
+  font-family:"Segoe Script","Brush Script MT","Lucida Handwriting","Apple Chancery","Snell Roundhand",cursive;
+  font-size:clamp(3.8rem,14vw,7rem);
+  line-height:1;
+  font-weight:400;
+  letter-spacing:.01em;
+  color:var(--white);
+  white-space:nowrap;
+  overflow:hidden;
+  width:0;
+  opacity:0;
+  filter:drop-shadow(0 8px 28px rgba(0,0,0,.35));
+  border-right:2px solid var(--black);
+  animation:writeOn 3.8s ease-out .2s forwards;
+}
+
+.quote{
+  margin:2rem auto 0;
+  max-width:25ch;
+  font-family:"Source Serif 4",Georgia,serif;
+  font-style:italic;
+  font-size:clamp(1.35rem,3vw,2rem);
+  line-height:1.35;
+}
+
+.copy{
+  margin:1.5rem auto 0;
+  max-width:48ch;
+  color:var(--white-70);
+  line-height:1.75;
+}
+
+.actions{
+  margin-top:2.2rem;
+  display:flex;
+  justify-content:center;
+  gap:.8rem;
+  flex-wrap:wrap;
+}
+
+a.button{
+  display:inline-block;
+  border:1px solid var(--gold-line);
+  border-radius:999px;
+  padding:.8rem 1.35rem;
+  color:var(--white);
+  text-decoration:none;
+  font-size:.76rem;
+  font-weight:700;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  transition:background .2s ease,border-color .2s ease,transform .2s ease;
+}
+
+a.button.primary{
+  background:var(--gold);
+  border-color:var(--gold);
+}
+
+a.button:hover,
+a.button:focus-visible{
+  background:var(--gold);
+  border-color:var(--gold);
+  transform:translateY(-2px);
+}
+
+a:focus-visible{
+  outline:2px solid var(--gold-bright);
+  outline-offset:3px;
+}
+
+.note{
+  margin-top:2.5rem;
+  font-size:.75rem;
+  color:rgba(255,255,255,.42);
+}
+
+@keyframes writeOn{
+  0%{width:0;opacity:0}
+  6%{opacity:1}
+  100%{width:100%;opacity:1}
+}
+
+@media (prefers-reduced-motion:reduce){
+  h1{
+    width:auto;
+    opacity:1;
+    border-right:0;
+    animation:none;
+  }
+  a.button{transition:none}
+  a.button:hover{transform:none}
+}
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">The Tip Jar</p>
+
+  <div class="thankyou-wrap">
+    <h1>Thank You!</h1>
+  </div>
+
+  <p class="quote">The beer may be metaphorical. The gratitude isn&rsquo;t.</p>
+  <p class="copy">Thank you for supporting the music. It&rsquo;s genuinely appreciated.</p>
+
+  <div class="actions">
+    <a class="button primary" href="index.html">Back to the website</a>
+    <a class="button" href="index.html#music">Listen to the music</a>
+  </div>
+
+  <p class="note">Stripe remains the official record of your payment.</p>
+</main>
+</body>
+</html>
